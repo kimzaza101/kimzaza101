@@ -1,13 +1,28 @@
-# Hi, I'm Kimhan 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f5c55,100:b3622a&height=210&section=header&text=Kimhan%20Singsawat&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=hardware-first%20builder%20%C2%B7%20Songkhla%2C%20Thailand&descSize=18&descAlignY=58&animation=fadeIn" alt="Kimhan Singsawat" width="100%" />
+</p>
 
-**AI engineering student · hardware-first builder · Songkhla, Thailand**
+<p align="center">
+  <a href="https://github.com/kimzaza101">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=E08A4C&center=true&vCenter=true&width=620&lines=Wiring+ESP32+boards+that+wake+my+PC;Running+LLMs+on+my+own+machine;Building+web+apps+that+ship+to+Android;Cutting+9%3A16+clips+with+karaoke+subs" alt="Typing intro" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20Engineering-Year%203-1f5c55?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RMUTSV-Songkhla-b3622a?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20for-freelance-2ea043?style=for-the-badge" />
+</p>
+
+---
+
+### 👋 About me
 
 I build things you can touch and systems that run on my own machine: IoT boards, web apps, local AI, and short-form video pipelines.
-Year 3, Artificial Intelligence and Digital Innovation Engineering, Rajamangala University of Technology Srivijaya.
 
 > สายฮาร์ดแวร์ที่เขียนโค้ดได้ · รับงานเว็บ, IoT และตัดคลิปสั้น · ออนไลน์หรือหน้างานในสงขลา
 
-## 🔧 Featured builds
+### 🔧 Featured builds
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -17,19 +32,32 @@ Year 3, Artificial Intelligence and Digital Innovation Engineering, Rajamangala 
 | [**TryOn**](https://github.com/kimzaza101/tryon-aws) | Virtual try-on web app: upload a photo and a garment, see the result. Shops can add their own catalog. The AI runs on a GPU worker at home. | Node.js · AWS S3 |
 | [**IoT Dashboard**](https://github.com/kimzaza101/IOT) | Real-time sensor dashboard with live charts and device status. | JavaScript · Chart.js |
 
-## 🧰 Toolbox
+### 🧰 Toolbox
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
-![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat&logo=nodered&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,angular,nestjs,nodejs,supabase,postgres,html,css,git,docker,vercel,vscode&perline=7" alt="Skills" />
+</p>
 
-## 🎬 Also
+<p align="center">
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=nodered&logoColor=white" />
+  <img src="https://img.shields.io/badge/Live2D-FF6F61?style=flat-square" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" />
+</p>
+
+### 🎬 Also
 
 Fast, motion-heavy 9:16 clips with karaoke subtitles, some rendered entirely from code.
 
 **Now building:** a free Thai voice-over pipeline (Thai TTS → RVC) so I never pay per character again.
+
+### 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kimzaza101/kimzaza101/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kimzaza101/kimzaza101/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/kimzaza101/kimzaza101/output/github-snake.svg" />
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b3622a,100:1f5c55&height=110&section=footer" width="100%" />
